@@ -20,7 +20,7 @@ backbone's temporal blindness.
 | Collapse | `first`/`before` ~98% TVR, `last`/`after` ~2%, SFR ~100% throughout |
 | Repair (k-hop, controlled) | 44.7% → **99.3%** answer accuracy |
 | Global mixed-set control | 14.7%, with (relation, object) branch fidelity 23.3% |
-| Full-test MultiTQ | Hits@1 30.1 → **39.2** (paired, identical front-end/backbone) |
+| Full-test MultiTQ | Hits@1 30.1 → **52.2** (paired, identical front-end/backbone) |
 | Discriminator | **2.08M trainable** params over a frozen MiniLM encoder |
 | Added cost | **no LLM forward pass, no external API call**; one 2.08M-param forward per contested branch (2.7–6.3 ms, CPU) |
 
@@ -49,7 +49,7 @@ otherwise identical score is injected.
   direction from a deterministic keyword rule; the topic entity, relation, anchor
   and candidate set are reconstructed from the question. A corpus without such a
   field would need a predicate classifier, whose errors would propagate.
-- **No SOTA claim.** The number to weigh is the paired 30.1 → 39.2 on an identical
+- **No SOTA claim.** The number to weigh is the paired 30.1 → 52.2 on an identical
   front-end, candidate set and backbone — not a position in a leaderboard. Systems
   we compare against differ in supervision, front-end assumptions and cost class.
 - **The registration finding is a correlate, not an isolated cause.** The
